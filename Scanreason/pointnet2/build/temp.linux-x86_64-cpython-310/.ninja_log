@@ -1,0 +1,10 @@
+# ninja log v5
+3	21530	1751441721999405919	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/interpolate_gpu.o	8fffeac864d347d1
+2	22916	1751441723387435000	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/group_points.o	91714b6c06fb4fa7
+2	22987	1751441723458436499	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/interpolate.o	1d9ac4cf5beaf439
+1	23096	1751441723568438881	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/bindings.o	8ee1e80eaba763c0
+1	23335	1751441723806445040	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/ball_query.o	985dadf4c61257a5
+3	23532	1751441724004448851	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/sampling.o	943cb5cbfe85a1f2
+1	23837	1751441724307454038	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/ball_query_gpu.o	3323de3e8498bfa6
+2	23927	1751441724397455934	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/group_points_gpu.o	d9888ea093fd9bfc
+3	24246	1751441724716463053	/mimer/NOBACKUP/groups/naiss2025-22-889/aregbede/ScanReason/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/sampling_gpu.o	826be1ade0c1ba3c

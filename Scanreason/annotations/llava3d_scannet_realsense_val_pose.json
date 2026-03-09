@@ -1,0 +1,2066 @@
+[
+  {
+    "id": 75,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        -0.0286,
+        0.1292,
+        0.4895
+      ],
+      "orientation": [
+        0.1246,
+        -0.911,
+        -0.3908,
+        -0.0429
+      ],
+      "poses": [
+        [
+          -0.0286,
+          0.1292,
+          0.4895,
+          0.1246,
+          -0.911,
+          -0.3908,
+          -0.0429
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 025 mug?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        -0.1225,
+        0.106,
+        0.4949
+      ],
+      "orientation": [
+        0.0889,
+        -0.6346,
+        0.7649,
+        0.0659
+      ],
+      "poses": [
+        [
+          -0.1225,
+          0.106,
+          0.4949,
+          0.0889,
+          -0.6346,
+          0.7649,
+          0.0659
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 018 plum?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        0.0537,
+        -0.0238,
+        0.4829
+      ],
+      "orientation": [
+        0.7401,
+        0.033,
+        -0.6717,
+        0.0033
+      ],
+      "poses": [
+        [
+          0.0537,
+          -0.0238,
+          0.4829,
+          0.7401,
+          0.033,
+          -0.6717,
+          0.0033
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 032 knife?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        0.0876,
+        -0.0558,
+        0.4604
+      ],
+      "orientation": [
+        0.2022,
+        0.5613,
+        -0.252,
+        -0.7619
+      ],
+      "poses": [
+        [
+          0.0876,
+          -0.0558,
+          0.4604,
+          0.2022,
+          0.5613,
+          -0.252,
+          -0.7619
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 072 d toy airplane?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        0.0478,
+        -0.0674,
+        0.4658
+      ],
+      "orientation": [
+        0.3473,
+        -0.0512,
+        0.2031,
+        -0.9141
+      ],
+      "poses": [
+        [
+          0.0478,
+          -0.0674,
+          0.4658,
+          0.3473,
+          -0.0512,
+          0.2031,
+          -0.9141
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 072 j toy airplane?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        0.0165,
+        0.0378,
+        0.4696
+      ],
+      "orientation": [
+        0.3447,
+        0.6204,
+        0.5251,
+        -0.4697
+      ],
+      "poses": [
+        [
+          0.0165,
+          0.0378,
+          0.4696,
+          0.3447,
+          0.6204,
+          0.5251,
+          -0.4697
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the nzskincare mouth rinse?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        0.0747,
+        0.1166,
+        0.4421
+      ],
+      "orientation": [
+        0.4384,
+        0.5596,
+        -0.4212,
+        -0.5632
+      ],
+      "poses": [
+        [
+          0.0747,
+          0.1166,
+          0.4421,
+          0.4384,
+          0.5596,
+          -0.4212,
+          -0.5632
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dabao sod?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        -0.1252,
+        0.0163,
+        0.4531
+      ],
+      "orientation": [
+        0.413,
+        0.4389,
+        -0.4444,
+        -0.6627
+      ],
+      "poses": [
+        [
+          -0.1252,
+          0.0163,
+          0.4531,
+          0.413,
+          0.4389,
+          -0.4444,
+          -0.6627
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the large elephant?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        -0.2176,
+        0.0444,
+        0.4751
+      ],
+      "orientation": [
+        0.066,
+        -0.2485,
+        -0.9576,
+        -0.1297
+      ],
+      "poses": [
+        [
+          -0.2176,
+          0.0444,
+          0.4751,
+          0.066,
+          -0.2485,
+          -0.9576,
+          -0.1297
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the darlie box?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        -0.039,
+        -0.0526,
+        0.4551
+      ],
+      "orientation": [
+        0.7763,
+        -0.1561,
+        0.4147,
+        0.4483
+      ],
+      "poses": [
+        [
+          -0.039,
+          -0.0526,
+          0.4551,
+          0.7763,
+          -0.1561,
+          0.4147,
+          0.4483
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dabao facewash?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "video": "scene_0010/realsense",
+    "target": {
+      "position": [
+        -0.1518,
+        -0.0788,
+        0.4575
+      ],
+      "orientation": [
+        0.8071,
+        0.0312,
+        -0.0833,
+        0.5837
+      ],
+      "poses": [
+        [
+          -0.1518,
+          -0.0788,
+          0.4575,
+          0.8071,
+          0.0312,
+          -0.0833,
+          0.5837
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the head shoulders supreme?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        0.0073,
+        0.0567,
+        0.4761
+      ],
+      "orientation": [
+        0.1101,
+        -0.9401,
+        -0.3042,
+        0.1073
+      ],
+      "poses": [
+        [
+          0.0073,
+          0.0567,
+          0.4761,
+          0.1101,
+          -0.9401,
+          -0.3042,
+          0.1073
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 035 power drill?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        -0.1205,
+        0.0217,
+        0.4498
+      ],
+      "orientation": [
+        0.5992,
+        0.2002,
+        0.0347,
+        0.7744
+      ],
+      "poses": [
+        [
+          -0.1205,
+          0.0217,
+          0.4498,
+          0.5992,
+          0.2002,
+          0.0347,
+          0.7744
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 037 scissors?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        -0.0253,
+        0.0768,
+        0.4893
+      ],
+      "orientation": [
+        0.8441,
+        -0.4883,
+        -0.2213,
+        0.0129
+      ],
+      "poses": [
+        [
+          -0.0253,
+          0.0768,
+          0.4893,
+          0.8441,
+          -0.4883,
+          -0.2213,
+          0.0129
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 012 strawberry?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        -0.0198,
+        -0.0526,
+        0.4474
+      ],
+      "orientation": [
+        0.7912,
+        -0.6076,
+        -0.0535,
+        0.0449
+      ],
+      "poses": [
+        [
+          -0.0198,
+          -0.0526,
+          0.4474,
+          0.7912,
+          -0.6076,
+          -0.0535,
+          0.0449
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 072 i toy airplane?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        -0.1587,
+        0.1422,
+        0.4914
+      ],
+      "orientation": [
+        0.1433,
+        -0.1622,
+        0.7818,
+        -0.5848
+      ],
+      "poses": [
+        [
+          -0.1587,
+          0.1422,
+          0.4914,
+          0.1433,
+          -0.1622,
+          0.7818,
+          -0.5848
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the sum37 secret repair?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        0.1137,
+        0.0658,
+        0.4866
+      ],
+      "orientation": [
+        0.064,
+        0.2212,
+        -0.9699,
+        -0.0789
+      ],
+      "poses": [
+        [
+          0.1137,
+          0.0658,
+          0.4866,
+          0.064,
+          0.2212,
+          -0.9699,
+          -0.0789
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dabao wash soup?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        -0.0868,
+        -0.0024,
+        0.4732
+      ],
+      "orientation": [
+        0.0134,
+        0.0234,
+        -0.1302,
+        0.9911
+      ],
+      "poses": [
+        [
+          -0.0868,
+          -0.0024,
+          0.4732,
+          0.0134,
+          0.0234,
+          -0.1302,
+          0.9911
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the kispa cleanser?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        0.0805,
+        -0.0352,
+        0.4578
+      ],
+      "orientation": [
+        0.6385,
+        0.276,
+        -0.7162,
+        0.0559
+      ],
+      "poses": [
+        [
+          0.0805,
+          -0.0352,
+          0.4578,
+          0.6385,
+          0.276,
+          -0.7162,
+          0.0559
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the gorilla?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        -0.1536,
+        0.083,
+        0.4714
+      ],
+      "orientation": [
+        0.3399,
+        -0.4184,
+        0.2597,
+        0.8012
+      ],
+      "poses": [
+        [
+          -0.1536,
+          0.083,
+          0.4714,
+          0.3399,
+          -0.4184,
+          0.2597,
+          0.8012
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the weiquan?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "video": "scene_0008/realsense",
+    "target": {
+      "position": [
+        0.0347,
+        -0.0897,
+        0.4528
+      ],
+      "orientation": [
+        0.8178,
+        -0.0042,
+        0.0156,
+        -0.5753
+      ],
+      "poses": [
+        [
+          0.0347,
+          -0.0897,
+          0.4528,
+          0.8178,
+          -0.0042,
+          0.0156,
+          -0.5753
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the hippo?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        0.0772,
+        0.0713,
+        0.4735
+      ],
+      "orientation": [
+        0.7107,
+        -0.0327,
+        0.6851,
+        0.1565
+      ],
+      "poses": [
+        [
+          0.0772,
+          0.0713,
+          0.4735,
+          0.7107,
+          -0.0327,
+          0.6851,
+          0.1565
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 003 cracker box?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        -0.064,
+        0.0335,
+        0.4877
+      ],
+      "orientation": [
+        0.0441,
+        0.1192,
+        0.9806,
+        0.1495
+      ],
+      "poses": [
+        [
+          -0.064,
+          0.0335,
+          0.4877,
+          0.0441,
+          0.1192,
+          0.9806,
+          0.1495
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 011 banana?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        0.1132,
+        -0.0822,
+        0.415
+      ],
+      "orientation": [
+        0.1286,
+        -0.9792,
+        0.1539,
+        0.0303
+      ],
+      "poses": [
+        [
+          0.1132,
+          -0.0822,
+          0.415,
+          0.1286,
+          -0.9792,
+          0.1539,
+          0.0303
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dish?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        -0.2346,
+        -0.0303,
+        0.4625
+      ],
+      "orientation": [
+        0.7455,
+        -0.4352,
+        -0.2727,
+        -0.4248
+      ],
+      "poses": [
+        [
+          -0.2346,
+          -0.0303,
+          0.4625,
+          0.7455,
+          -0.4352,
+          -0.2727,
+          -0.4248
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 015 peach?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        -0.1545,
+        -0.0071,
+        0.4576
+      ],
+      "orientation": [
+        0.0835,
+        -0.8196,
+        0.5658,
+        0.0346
+      ],
+      "poses": [
+        [
+          -0.1545,
+          -0.0071,
+          0.4576,
+          0.0835,
+          -0.8196,
+          0.5658,
+          0.0346
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 016 pear?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        -0.1028,
+        0.0017,
+        0.4765
+      ],
+      "orientation": [
+        0.1427,
+        0.3761,
+        -0.6888,
+        0.6032
+      ],
+      "poses": [
+        [
+          -0.1028,
+          0.0017,
+          0.4765,
+          0.1427,
+          0.3761,
+          -0.6888,
+          0.6032
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 044 flat screwdriver?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        -0.1962,
+        0.0646,
+        0.4876
+      ],
+      "orientation": [
+        0.0745,
+        -0.7664,
+        0.6328,
+        0.0817
+      ],
+      "poses": [
+        [
+          -0.1962,
+          0.0646,
+          0.4876,
+          0.0745,
+          -0.7664,
+          0.6328,
+          0.0817
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the camel?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        0.1002,
+        -0.1185,
+        0.3952
+      ],
+      "orientation": [
+        0.9169,
+        0.3024,
+        -0.0067,
+        -0.2605
+      ],
+      "poses": [
+        [
+          0.1002,
+          -0.1185,
+          0.3952,
+          0.9169,
+          0.3024,
+          -0.0067,
+          -0.2605
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the head shoulders care?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "video": "scene_0002/realsense",
+    "target": {
+      "position": [
+        -0.1329,
+        -0.0927,
+        0.4643
+      ],
+      "orientation": [
+        0.2069,
+        0.6727,
+        0.3784,
+        -0.6012
+      ],
+      "poses": [
+        [
+          -0.1329,
+          -0.0927,
+          0.4643,
+          0.2069,
+          0.6727,
+          0.3784,
+          -0.6012
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the tape?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 463,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        0.0906,
+        0.078,
+        0.4356
+      ],
+      "orientation": [
+        0.0864,
+        0.1068,
+        0.6075,
+        0.7823
+      ],
+      "poses": [
+        [
+          0.0906,
+          0.078,
+          0.4356,
+          0.0864,
+          0.1068,
+          0.6075,
+          0.7823
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dabao wash soup?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 464,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        0.0327,
+        0.1011,
+        0.4953
+      ],
+      "orientation": [
+        0.0207,
+        -0.2576,
+        -0.9599,
+        -0.1088
+      ],
+      "poses": [
+        [
+          0.0327,
+          0.1011,
+          0.4953,
+          0.0207,
+          -0.2576,
+          -0.9599,
+          -0.1088
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dabao sod?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 465,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        0.1,
+        -0.0194,
+        0.466
+      ],
+      "orientation": [
+        0.5882,
+        0.3773,
+        0.6904,
+        -0.187
+      ],
+      "poses": [
+        [
+          0.1,
+          -0.0194,
+          0.466,
+          0.5882,
+          0.3773,
+          0.6904,
+          -0.187
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the darlie box?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 466,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        -0.0395,
+        0.0775,
+        0.497
+      ],
+      "orientation": [
+        0.6702,
+        -0.2874,
+        -0.021,
+        0.6839
+      ],
+      "poses": [
+        [
+          -0.0395,
+          0.0775,
+          0.497,
+          0.6702,
+          -0.2874,
+          -0.021,
+          0.6839
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 012 strawberry?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 467,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        -0.1141,
+        0.058,
+        0.4706
+      ],
+      "orientation": [
+        0.0282,
+        -0.3997,
+        0.9087,
+        0.1171
+      ],
+      "poses": [
+        [
+          -0.1141,
+          0.058,
+          0.4706,
+          0.0282,
+          -0.3997,
+          0.9087,
+          0.1171
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 025 mug?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 468,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        -0.0319,
+        0.1463,
+        0.4849
+      ],
+      "orientation": [
+        0.8783,
+        0.126,
+        -0.0315,
+        0.4601
+      ],
+      "poses": [
+        [
+          -0.0319,
+          0.1463,
+          0.4849,
+          0.8783,
+          0.126,
+          -0.0315,
+          0.4601
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 005 tomato soup can?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 469,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        -0.093,
+        -0.0345,
+        0.4689
+      ],
+      "orientation": [
+        0.9504,
+        0.0628,
+        -0.1775,
+        0.2478
+      ],
+      "poses": [
+        [
+          -0.093,
+          -0.0345,
+          0.4689,
+          0.9504,
+          0.0628,
+          -0.1775,
+          0.2478
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the hippo?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 470,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        -0.0416,
+        0.0243,
+        0.4679
+      ],
+      "orientation": [
+        0.9894,
+        0.1008,
+        -0.056,
+        0.0887
+      ],
+      "poses": [
+        [
+          -0.0416,
+          0.0243,
+          0.4679,
+          0.9894,
+          0.1008,
+          -0.056,
+          0.0887
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 065 b cups?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 471,
+    "video": "scene_0053/realsense",
+    "target": {
+      "position": [
+        -0.0032,
+        -0.039,
+        0.4498
+      ],
+      "orientation": [
+        0.5847,
+        0.335,
+        0.7188,
+        -0.1705
+      ],
+      "poses": [
+        [
+          -0.0032,
+          -0.039,
+          0.4498,
+          0.5847,
+          0.335,
+          0.7188,
+          -0.1705
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the nzskincare mouth rinse?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 553,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        -0.164,
+        0.1336,
+        0.51
+      ],
+      "orientation": [
+        0.602,
+        -0.3167,
+        -0.1424,
+        0.719
+      ],
+      "poses": [
+        [
+          -0.164,
+          0.1336,
+          0.51,
+          0.602,
+          -0.3167,
+          -0.1424,
+          0.719
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 012 strawberry?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 554,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        0.0391,
+        -0.0521,
+        0.4439
+      ],
+      "orientation": [
+        0.0763,
+        -0.2722,
+        0.8868,
+        0.3655
+      ],
+      "poses": [
+        [
+          0.0391,
+          -0.0521,
+          0.4439,
+          0.0763,
+          -0.2722,
+          0.8868,
+          0.3655
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the 015 peach?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 555,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        -0.1613,
+        0.0938,
+        0.4437
+      ],
+      "orientation": [
+        0.2794,
+        0.3643,
+        0.5589,
+        0.6905
+      ],
+      "poses": [
+        [
+          -0.1613,
+          0.0938,
+          0.4437,
+          0.2794,
+          0.3643,
+          0.5589,
+          0.6905
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dabao wash soup?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 556,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        -0.0277,
+        0.1371,
+        0.5013
+      ],
+      "orientation": [
+        0.0118,
+        0.0155,
+        0.9992,
+        0.0349
+      ],
+      "poses": [
+        [
+          -0.0277,
+          0.1371,
+          0.5013,
+          0.0118,
+          0.0155,
+          0.9992,
+          0.0349
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the darlie toothpaste?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 557,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        -0.0053,
+        -0.0409,
+        0.4229
+      ],
+      "orientation": [
+        0.1129,
+        -0.8843,
+        -0.4476,
+        -0.07
+      ],
+      "poses": [
+        [
+          -0.0053,
+          -0.0409,
+          0.4229,
+          0.1129,
+          -0.8843,
+          -0.4476,
+          -0.07
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the dish?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 558,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        -0.0233,
+        0.0096,
+        0.4466
+      ],
+      "orientation": [
+        0.8332,
+        -0.2097,
+        -0.082,
+        -0.505
+      ],
+      "poses": [
+        [
+          -0.0233,
+          0.0096,
+          0.4466,
+          0.8332,
+          -0.2097,
+          -0.082,
+          -0.505
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the camel?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 559,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        0.1387,
+        0.0213,
+        0.4726
+      ],
+      "orientation": [
+        0.6656,
+        0.1489,
+        0.7305,
+        0.0331
+      ],
+      "poses": [
+        [
+          0.1387,
+          0.0213,
+          0.4726,
+          0.6656,
+          0.1489,
+          0.7305,
+          0.0331
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the darlie box?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 560,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        0.0014,
+        0.0567,
+        0.4963
+      ],
+      "orientation": [
+        0.7333,
+        0.0033,
+        0.0823,
+        -0.6749
+      ],
+      "poses": [
+        [
+          0.0014,
+          0.0567,
+          0.4963,
+          0.7333,
+          0.0033,
+          0.0823,
+          -0.6749
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the head shoulders supreme?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 561,
+    "video": "scene_0063/realsense",
+    "target": {
+      "position": [
+        -0.1545,
+        0.0059,
+        0.4381
+      ],
+      "orientation": [
+        0.9351,
+        0.0804,
+        -0.027,
+        0.344
+      ],
+      "poses": [
+        [
+          -0.1545,
+          0.0059,
+          0.4381,
+          0.9351,
+          0.0804,
+          -0.027,
+          0.344
+        ]
+      ]
+    },
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<video>\nWhat is the pose of the tape?"
+      },
+      {
+        "from": "gpt",
+        "value": "Answer: <poses>.",
+        "poses_seq": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  }
+]
