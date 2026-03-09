@@ -7,8 +7,8 @@ from io import BytesIO
 from PIL import Image
 from transformers import AutoTokenizer
 
-
-access_token = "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"
+import os
+HF_TOKEN = os.getenv("HF_TOKEN")
 class SeparatorStyle(Enum):
     """Different separator style."""
 
